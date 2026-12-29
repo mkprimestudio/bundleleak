@@ -1,0 +1,14 @@
+{
+  "name": "bundleleak",
+  "version": "1.0.0",
+  "description": "Check whether your build output contains real values from your .env files, before you ship it.",
+  "bin": { "bundleleak": "bin/bundleleak.js" },
+  "main": "bin/bundleleak.js",
+  "scripts": { "test": "node --test test/" },
+  "files": ["bin/"],
+  "engines": { "node": ">=18" },
+  "keywords": ["secrets", "env", "build", "leak", "ci", "security", "dotenv"],
+  "author": "Mohamed Kamal",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/mkprimestudio/bundleleak.git" }
+}
