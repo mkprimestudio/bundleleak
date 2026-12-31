@@ -4,7 +4,7 @@
   "description": "Check whether your build output contains real values from your .env files, before you ship it.",
   "bin": { "bundleleak": "bin/bundleleak.js" },
   "main": "bin/bundleleak.js",
-  "scripts": { "test": "node --test test/" },
+  "scripts": { "test": "node --test" },
   "files": ["bin/"],
   "engines": { "node": ">=18" },
   "keywords": ["secrets", "env", "build", "leak", "ci", "security", "dotenv"],
